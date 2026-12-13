@@ -1,0 +1,97 @@
+[
+  {
+    "variable": "dti",
+    "psi": 0.07022306185970634,
+    "status": "Stable"
+  },
+  {
+    "variable": "predicted_pd",
+    "psi": 0.05066794540670003,
+    "status": "Stable"
+  },
+  {
+    "variable": "open_acc",
+    "psi": 0.04641274782674434,
+    "status": "Stable"
+  },
+  {
+    "variable": "total_acc",
+    "psi": 0.04445874531894154,
+    "status": "Stable"
+  },
+  {
+    "variable": "credit_history_months",
+    "psi": 0.040823390560056,
+    "status": "Stable"
+  },
+  {
+    "variable": "int_rate",
+    "psi": 0.030698329489399115,
+    "status": "Stable"
+  },
+  {
+    "variable": "revol_util",
+    "psi": 0.027226905515461076,
+    "status": "Stable"
+  },
+  {
+    "variable": "delinq_2yrs",
+    "psi": 0.021758602269679655,
+    "status": "Stable"
+  },
+  {
+    "variable": "emp_length",
+    "psi": 0.01995563326934295,
+    "status": "Stable"
+  },
+  {
+    "variable": "installment",
+    "psi": 0.018186720945039175,
+    "status": "Stable"
+  },
+  {
+    "variable": "loan_amnt",
+    "psi": 0.017540437935247406,
+    "status": "Stable"
+  },
+  {
+    "variable": "revol_bal",
+    "psi": 0.010384786602386347,
+    "status": "Stable"
+  },
+  {
+    "variable": "total_rev_hi_lim",
+    "psi": 0.009241958204257047,
+    "status": "Stable"
+  },
+  {
+    "variable": "annual_inc",
+    "psi": 0.00755191799787142,
+    "status": "Stable"
+  },
+  {
+    "variable": "tot_cur_bal",
+    "psi": 0.007220586951018219,
+    "status": "Stable"
+  },
+  {
+    "variable": "inq_last_6mths",
+    "psi": 0.006979291391714808,
+    "status": "Stable"
+  },
+  {
+    "variable": "term",
+    "psi": 0.0,
+    "status": "Stable"
+  },
+  {
+    "variable": "pub_rec",
+    "psi": 0.0,
+    "status": "Stable"
+  },
+  {
+    "variable": "tot_coll_amt",
+    "psi": 0.0,
+    "status": "Stable"
+  }
+]

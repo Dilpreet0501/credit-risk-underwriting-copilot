@@ -1,0 +1,291 @@
+{
+  "dataset": {
+    "total_matured_rows": 237695,
+    "train_rows": 170359,
+    "val_rows": 32348,
+    "oot_test_rows": 34988,
+    "train_default_rate": 0.19447754447959897,
+    "val_default_rate": 0.25809941882032894,
+    "oot_test_default_rate": 0.2711786898365154,
+    "train_date_range": [
+      "2007-06",
+      "2014-01"
+    ],
+    "val_date_range": [
+      "2014-02",
+      "2014-06"
+    ],
+    "test_date_range": [
+      "2014-07",
+      "2014-12"
+    ],
+    "empirical_train_lgd": 0.6129865885787885
+  },
+  "champion": {
+    "model_name": "xgboost",
+    "calibration_method": "sigmoid",
+    "optimal_pd_threshold_tau_star": 0.375,
+    "grade_baseline_threshold": 0.43,
+    "device_used": "cpu"
+  },
+  "time_series_cv": [
+    {
+      "model": "xgboost",
+      "cv_roc_auc_mean": 0.6998935097557952,
+      "cv_roc_auc_std": 0.006513511933944066,
+      "cv_pr_auc_mean": 0.3722636101544574,
+      "cv_brier_mean": 0.14887847023429746,
+      "cv_log_loss_mean": 0.46490087037480854
+    },
+    {
+      "model": "lightgbm",
+      "cv_roc_auc_mean": 0.6994917746490998,
+      "cv_roc_auc_std": 0.007597401083550225,
+      "cv_pr_auc_mean": 0.3707609514280743,
+      "cv_brier_mean": 0.14899145271526038,
+      "cv_log_loss_mean": 0.46525387315815214
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "cv_roc_auc_mean": 0.6984046091481786,
+      "cv_roc_auc_std": 0.007261463200233676,
+      "cv_pr_auc_mean": 0.36868785687145555,
+      "cv_brier_mean": 0.14910078923492165,
+      "cv_log_loss_mean": 0.46531858504573154
+    },
+    {
+      "model": "logistic_regression",
+      "cv_roc_auc_mean": 0.6954661125226393,
+      "cv_roc_auc_std": 0.010643609348512356,
+      "cv_pr_auc_mean": 0.36479507134724626,
+      "cv_brier_mean": 0.14977316487770315,
+      "cv_log_loss_mean": 0.46713852882122386
+    }
+  ],
+  "calibration_validation_cv": [
+    {
+      "method": "sigmoid",
+      "brier_score": 0.1715803449234923,
+      "log_loss": 0.5180262063344545,
+      "ece": 0.005043398345297425
+    },
+    {
+      "method": "isotonic",
+      "brier_score": 0.1717063327740982,
+      "log_loss": 0.5187519979452888,
+      "ece": 0.0029657490880321672
+    },
+    {
+      "method": "uncalibrated",
+      "brier_score": 0.17279561528610313,
+      "log_loss": 0.521604798286221,
+      "ece": 0.034131446982665625
+    }
+  ],
+  "oot_test_models": [
+    {
+      "model": "lightgbm",
+      "roc_auc": 0.7182122722613498,
+      "gini": 0.4364245445226995,
+      "ks_statistic": 0.3180902357570347,
+      "pr_auc": 0.47025777356176485,
+      "brier_score": 0.17722963947875367,
+      "log_loss": 0.5307535848822157,
+      "ece": 0.047252299839183554
+    },
+    {
+      "model": "ensemble_gbdt_lr",
+      "roc_auc": 0.7178948888999107,
+      "gini": 0.4357897777998214,
+      "ks_statistic": 0.3169344641735278,
+      "pr_auc": 0.47038511931489757,
+      "brier_score": 0.177333620742595,
+      "log_loss": 0.5309608197597597,
+      "ece": 0.04773968181906475
+    },
+    {
+      "model": "xgboost",
+      "roc_auc": 0.7169927338557683,
+      "gini": 0.4339854677115367,
+      "ks_statistic": 0.3168507753860398,
+      "pr_auc": 0.46930471482404923,
+      "brier_score": 0.17744576846982008,
+      "log_loss": 0.5314093594128043,
+      "ece": 0.047514732822127835
+    },
+    {
+      "model": "xgboost_calibrated (sigmoid)",
+      "roc_auc": 0.7169927338557683,
+      "gini": 0.4339854677115367,
+      "ks_statistic": 0.3168507753860398,
+      "pr_auc": 0.46930471482404923,
+      "brier_score": 0.17628333831154713,
+      "log_loss": 0.5291071373454996,
+      "ece": 0.022296473917029404
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "roc_auc": 0.7151807236385279,
+      "gini": 0.43036144727705583,
+      "ks_statistic": 0.31207018152961025,
+      "pr_auc": 0.4654645642806372,
+      "brier_score": 0.17813581348565977,
+      "log_loss": 0.5332236782670686,
+      "ece": 0.04953943434016636
+    },
+    {
+      "model": "logistic_regression",
+      "roc_auc": 0.7119871747181167,
+      "gini": 0.42397434943623336,
+      "ks_statistic": 0.30871575240551535,
+      "pr_auc": 0.46247150341606325,
+      "brier_score": 0.17840603247114245,
+      "log_loss": 0.534204240162351,
+      "ece": 0.046666284321841445
+    },
+    {
+      "model": "lc_grade_baseline",
+      "roc_auc": 0.6772080171444632,
+      "gini": 0.35441603428892643,
+      "ks_statistic": 0.2530175247164633,
+      "pr_auc": 0.3943430109040071,
+      "brier_score": 0.18544998353478467,
+      "log_loss": 0.551327400092085,
+      "ece": 0.049463727060374295
+    }
+  ],
+  "oot_business_policies": [
+    {
+      "policy": "Approve All (No Model)",
+      "approved_loans": 34988,
+      "approval_rate": 1.0,
+      "approved_default_rate": 0.2711786898365154,
+      "total_funded_usd": 496455550.0,
+      "total_profit_usd": -4696374.883217046,
+      "roi_pct": -0.9459809409356077,
+      "profit_lift_vs_approve_all_usd": 0.0
+    },
+    {
+      "policy": "Naive ML Cutoff (PD <= 0.50)",
+      "approved_loans": 31714,
+      "approval_rate": 0.9064250600205784,
+      "approved_default_rate": 0.24071388030522797,
+      "total_funded_usd": 439557650.0,
+      "total_profit_usd": 2753974.447923843,
+      "roi_pct": 0.6265331630387602,
+      "profit_lift_vs_approve_all_usd": 7450349.331140889
+    },
+    {
+      "policy": "Optimal Portfolio Cutoff (PD <= 0.375)",
+      "approved_loans": 28073,
+      "approval_rate": 0.8023608094203727,
+      "approved_default_rate": 0.21436967905104548,
+      "total_funded_usd": 379453975.0,
+      "total_profit_usd": 5034946.40788714,
+      "roi_pct": 1.3268925191486374,
+      "profit_lift_vs_approve_all_usd": 9731321.291104186
+    },
+    {
+      "policy": "Loan-Level Positive Expected Profit (EP > 0)",
+      "approved_loans": 19024,
+      "approval_rate": 0.5437292786098091,
+      "approved_default_rate": 0.21819806560134566,
+      "total_funded_usd": 273861425.0,
+      "total_profit_usd": 11115075.17408996,
+      "roi_pct": 4.0586494334096015,
+      "profit_lift_vs_approve_all_usd": 15811450.057307007
+    },
+    {
+      "policy": "LC Grade-Only Baseline (PD <= 0.430)",
+      "approved_loans": 34988,
+      "approval_rate": 1.0,
+      "approved_default_rate": 0.2711786898365154,
+      "total_funded_usd": 496455550.0,
+      "total_profit_usd": -4696374.883217046,
+      "roi_pct": -0.9459809409356077,
+      "profit_lift_vs_approve_all_usd": 0.0
+    }
+  ],
+  "top_shap_features": [
+    {
+      "feature": "int_rate_x_term",
+      "mean_abs_shap": 0.3591962763206393
+    },
+    {
+      "feature": "monthly_free_cashflow",
+      "mean_abs_shap": 0.126469554833413
+    },
+    {
+      "feature": "interest_to_income",
+      "mean_abs_shap": 0.1264222690887036
+    },
+    {
+      "feature": "int_rate",
+      "mean_abs_shap": 0.1193108864746173
+    },
+    {
+      "feature": "addr_state_te",
+      "mean_abs_shap": 0.07088716104468494
+    },
+    {
+      "feature": "open_to_total_acc_ratio",
+      "mean_abs_shap": 0.06278715287602972
+    },
+    {
+      "feature": "revol_bal_to_income",
+      "mean_abs_shap": 0.05250636685095833
+    },
+    {
+      "feature": "revol_util",
+      "mean_abs_shap": 0.04841514975967584
+    },
+    {
+      "feature": "post_loan_dti",
+      "mean_abs_shap": 0.04620886376162525
+    },
+    {
+      "feature": "credit_history_months",
+      "mean_abs_shap": 0.04483034732454507
+    },
+    {
+      "feature": "dti_x_revol_util",
+      "mean_abs_shap": 0.04193461905730146
+    },
+    {
+      "feature": "total_rev_hi_lim",
+      "mean_abs_shap": 0.04118002202826756
+    },
+    {
+      "feature": "inq_last_6mths",
+      "mean_abs_shap": 0.03753528560255654
+    },
+    {
+      "feature": "emp_length",
+      "mean_abs_shap": 0.036350301010459586
+    },
+    {
+      "feature": "purpose_te",
+      "mean_abs_shap": 0.03391933288926157
+    },
+    {
+      "feature": "loan_to_income",
+      "mean_abs_shap": 0.03279860023301444
+    },
+    {
+      "feature": "avg_revol_bal_per_acc",
+      "mean_abs_shap": 0.03164967872575653
+    },
+    {
+      "feature": "annual_inc",
+      "mean_abs_shap": 0.029444053635015736
+    },
+    {
+      "feature": "dti",
+      "mean_abs_shap": 0.02798050374201557
+    },
+    {
+      "feature": "avg_cur_bal_per_acc",
+      "mean_abs_shap": 0.02796098303542658
+    }
+  ]
+}

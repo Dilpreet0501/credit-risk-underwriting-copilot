@@ -1,0 +1,31 @@
+data:
+  url: "https://rakamin-lms.s3.ap-southeast-1.amazonaws.com/vix-assets/idx-partners/loan_data_2007_2014.csv"
+  raw_path: "data/raw/loan_data_2007_2014.csv"
+  processed_path: "data/processed/lending_club_matured.parquet"
+  good_statuses:
+    - "Fully Paid"
+    - "Does not meet the credit policy. Status:Fully Paid"
+  bad_statuses:
+    - "Charged Off"
+    - "Default"
+    - "Late (31-120 days)"
+    - "Does not meet the credit policy. Status:Charged Off"
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+
+business:
+  annual_funding_cost_rate: 0.03
+  manual_review_band_width: 0.03
+
+modeling:
+  random_state: 42
+  cv_splits: 4
+  device: "auto"
+  calibration_methods:
+    - "sigmoid"
+    - "isotonic"
+
+explainability:
+  shap_sample_size: 2000
+  top_adverse_reasons: 4

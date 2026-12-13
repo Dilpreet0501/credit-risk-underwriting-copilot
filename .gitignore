@@ -1,0 +1,14 @@
+.venv/
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+try.ipynb
+output.png
+output2.png
+output3.png
+legacy_hmeq/
